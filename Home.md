@@ -8,7 +8,7 @@ Here’s a starter wiki page for your fedai project. You can copy and paste this
 
 ## Overview
 
-fedai aims to provide a robust platform for [briefly describe the main purpose or goal of your project, e.g., federated AI, data analysis, automation, etc.]. The project leverages modern web technologies to deliver scalable and efficient solutions.
+fedai aims to provide a robust platform for Agricultural Assistance . The project leverages modern web technologies to deliver scalable and efficient solutions.
 
 ## Features
 
