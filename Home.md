@@ -15,7 +15,7 @@ fedai aims to provide a robust platform for Agricultural Assistance . The projec
 - Written mainly in TypeScript for type safety and maintainability
 - Supports modular JavaScript integration
 - Responsive design with CSS and HTML
-- [Add more features specific to your project]
+
 
 ## Getting Started
 
@@ -23,7 +23,7 @@ fedai aims to provide a robust platform for Agricultural Assistance . The projec
 
 - Node.js (version X.X.X or later)
 - npm or yarn
-- [Any other dependencies]
+
 
 ### Installation
 
